@@ -4143,6 +4143,34 @@
       "input_tokens": 5510,
       "output_tokens": 591,
       "cost_usd": 0.000591
+    },
+    {
+      "date": "2027-01-01",
+      "video_id": "_5liC6mAEpE",
+      "input_tokens": 2582,
+      "output_tokens": 457,
+      "cost_usd": 0.000331
+    },
+    {
+      "date": "2027-01-01",
+      "video_id": "EAzGx65lo7A",
+      "input_tokens": 3821,
+      "output_tokens": 592,
+      "cost_usd": 0.000464
+    },
+    {
+      "date": "2027-01-01",
+      "video_id": "wK_dICY8l8k",
+      "input_tokens": 3582,
+      "output_tokens": 521,
+      "cost_usd": 0.000425
+    },
+    {
+      "date": "2027-01-01",
+      "video_id": "v1rwOMP3x9c",
+      "input_tokens": 4897,
+      "output_tokens": 497,
+      "cost_usd": 0.000516
     }
   ],
   "monthly": {
@@ -4154,7 +4182,8 @@
     "2026-09": 0.053082,
     "2026-10": 0.056772,
     "2026-11": 0.01005,
-    "2026-12": 0.041853
+    "2026-12": 0.041853,
+    "2027-01": 0.001736
   },
   "_seed_note": "seeded from PoC; will be overwritten by first real run"
 }
